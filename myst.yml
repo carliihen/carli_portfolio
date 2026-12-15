@@ -1,0 +1,28 @@
+# See docs at: https://mystmd.org/guide/frontmatter
+version: 1
+project:
+  id: d8cdd25d-ed30-4914-9fe3-3ac3723c7106
+  title: Carli Henderson | Portfolio and Digital Resume
+  # description:
+  # keywords: []
+  # authors: []
+  linkedin: https://www.linkedin.com/in/carli-henderson7
+  github: https://github.com/carliihen
+  # To autogenerate a Table of Contents, run "myst init --write-toc"
+  toc:
+    - title: Home
+      file: README.md
+    - title: Resume
+      file: resume.md
+    - title: Portfolio
+      file: examplework.md
+    - title: Presentations
+      file: presentations.md
+    - title: Awards
+      file: awards.md
+site:
+  template: book-theme
+  logo_text: Carli Henderson - Professional Portfolio and Digital Resume
+  # options:
+  #   favicon: favicon.ico
+  #   logo: site_logo.png
